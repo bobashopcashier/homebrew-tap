@@ -2,12 +2,12 @@
 
 Homebrew formulas for [`bobashopcashier`](https://github.com/bobashopcashier) projects.
 
-## kalshi-agent-cli
+## kalshi-cli
 
 Install the agent-native Kalshi CLI:
 
 ```sh
-brew install bobashopcashier/tap/kalshi-agent-cli
+brew install bobashopcashier/tap/kalshi-cli
 ```
 
 Verify the installation without credentials or network access:
@@ -20,6 +20,6 @@ kalshi commands list --compact
 Upgrade or uninstall it with:
 
 ```sh
-brew upgrade bobashopcashier/tap/kalshi-agent-cli
-brew uninstall kalshi-agent-cli
+brew upgrade bobashopcashier/tap/kalshi-cli
+brew uninstall kalshi-cli
 ```
