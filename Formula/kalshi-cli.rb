@@ -1,9 +1,9 @@
-class KalshiAgentCli < Formula
+class KalshiCli < Formula
   desc "Agent-native CLI for the Kalshi API"
-  homepage "https://github.com/bobashopcashier/kalshi-agent-cli"
-  url "https://github.com/bobashopcashier/kalshi-agent-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "a88b6307822b6b6a4e19171c11c1d3a8bef3fd47f91967297b37e4f238d05d93"
-  head "https://github.com/bobashopcashier/kalshi-agent-cli.git", branch: "main"
+  homepage "https://github.com/bobashopcashier/kalshi-cli"
+  url "https://github.com/bobashopcashier/kalshi-cli/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "50bb22cc916764444e52ff7dc1920f66b7e7fcb84b02292ed4883e64a8a7597e"
+  head "https://github.com/bobashopcashier/kalshi-cli.git", branch: "main"
 
   depends_on "go" => :build
 
